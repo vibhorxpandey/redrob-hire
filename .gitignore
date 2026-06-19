@@ -1,0 +1,13 @@
+artifacts/
+bundle/candidates.jsonl
+__pycache__/
+.pytest_cache/
+*.npy
+*.pyc
+.env
+.DS_Store
+.venv/
+venv/
+
+# Submission artifact — uploaded to the portal, not tracked
+submission.csv

@@ -1,0 +1,22 @@
+# Core (rule-based pipeline — always required)
+numpy==2.4.3
+pyyaml==6.0.3
+rank-bm25==0.2.2
+pydantic==2.12.5
+python-dateutil==2.9.0.post0
+
+# ML retrieval stages (Stage 2 dense + Stage 3 cross-encoder).
+# CPU torch — no CUDA. Verified working on Python 3.14 with torch 2.11 CPU
+# wheels; on interpreters without a torch wheel use Python 3.10-3.12.
+# The dense/reranker stages are lazily imported and the pipeline degrades
+# gracefully to the rule-based shell if these cannot load.
+sentence-transformers==5.6.0
+torch==2.11.0
+transformers==5.12.1
+
+# Test
+pytest==9.1.0
+
+# Note: JSONL is streamed line-by-line via the stdlib json module (correct for
+# line-delimited JSON), so no ijson dependency is needed.
+# The optional Gradio sandbox demo lives in requirements-sandbox.txt.
