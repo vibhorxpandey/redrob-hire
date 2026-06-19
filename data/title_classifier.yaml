@@ -1,0 +1,76 @@
+# 4-tier title classifier. Patterns are matched case-insensitively as
+# regex against the candidate headline / current title. First tier that
+# matches (A -> B -> C -> D order with the resolution logic in title.py)
+# determines tier_fit. Tier B/C require ML evidence in career_history;
+# that evidence check lives in title.py (ml_evidence_terms below).
+
+tiers:
+  A:
+    fit: 1.0
+    patterns:
+      - '\b(ml|machine[ -]?learning)\s+engineer\b'
+      - '\bapplied\s+scientist\b'
+      - '\bnlp\s+engineer\b'
+      - '\bsearch\s+engineer\b'
+      - '\brecommendation\s+(systems?\s+)?engineer\b'
+      - '\bresearch\s+engineer\b'
+      - '\b(staff|principal|senior\s+staff)\s+(ml|machine[ -]?learning|ai)\s+engineer\b'
+      - '\bai\s+engineer\b'
+      - '\bml\s+scientist\b'
+
+  B:
+    fit: 0.55
+    requires_ml_evidence: true
+    patterns:
+      - '\bsoftware\s+engineer\b'
+      - '\bdata\s+scientist\b'
+      - '\bbackend\s+engineer\b'
+      - '\bsenior\s+software\s+engineer\b'
+      - '\bsde\b'
+
+  C:
+    fit: 0.30
+    patterns:
+      - '\bdata\s+engineer\b'
+      - '\bmlops\s+engineer\b'
+      - '\bcloud\s+engineer\b'
+      - '\bplatform\s+engineer\b'
+
+  D:
+    fit: 0.0
+    patterns:
+      - '\bmarketing\s+manager\b'
+      - '\bhr\s+manager\b'
+      - '\baccountant\b'
+      - '\bcivil\s+engineer\b'
+      - '\bmechanical\s+engineer\b'
+      - '\boperations?\s+manager\b'
+      - '\bgraphic\s+designer\b'
+      - '\bcustomer\s+support\b'
+      - '\bqa\s+engineer\b'
+      - '\bsales\s+executive\b'
+      - '\b\.?net\s+developer\b'
+      - '\bjava\s+developer\b'
+      - '\bproject\s+manager\b'
+
+# Terms that count as ML evidence in career_history descriptions for
+# Tier B promotion (and to rescue Java/.NET developers showing an ML pivot).
+ml_evidence_terms:
+  - machine learning
+  - deep learning
+  - ml
+  - nlp
+  - information retrieval
+  - search
+  - ranking
+  - retrieval
+  - embeddings
+  - recommendation
+  - learning-to-rank
+  - learning to rank
+  - rag
+  - vector search
+  - llm
+  - transformer
+  - pytorch
+  - tensorflow
