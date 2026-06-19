@@ -32,13 +32,22 @@ CSV_COLUMNS = ["candidate_id", "rank", "score", "reasoning"]
 
 
 def build_jd_text(jd_path: Path | None) -> str:
-    """Read the JD markdown if present; otherwise synthesize from the query bank."""
-    if jd_path is not None and jd_path.is_file():
-        return jd_path.read_text(encoding="utf-8").strip()
+    """Return the JD text used for cross-encoder reranking.
+
+    We deliberately prefer the curated ``rerank_text`` in data/jd_queries.yaml
+    over the raw job_description.md: the cross-encoder only sees ~512 tokens, and
+    the raw JD's first 512 tokens are narrative preamble, not requirements. The
+    ``--jd`` file is still accepted (provenance / human reference) and appended
+    only if no curated text exists."""
     cfg = load_yaml("jd_queries.yaml")
-    logging.getLogger(__name__).warning(
-        "JD file not found — synthesizing JD text from data/jd_queries.yaml"
-    )
+    rerank_text = cfg.get("rerank_text")
+    if rerank_text:
+        return rerank_text.strip()
+    if jd_path is not None and jd_path.is_file():
+        logging.getLogger(__name__).warning(
+            "No rerank_text in jd_queries.yaml — falling back to raw JD (may truncate)."
+        )
+        return jd_path.read_text(encoding="utf-8").strip()
     return cfg.get("job_title", "Senior AI Engineer") + ". " + " ".join(cfg["queries"])
 
 

@@ -5,6 +5,25 @@
 # exact order.
 job_title: "Senior AI Engineer at Redrob"
 
+# Distilled JD used for cross-encoder reranking. The full job_description.md is a
+# ~2500-word narrative whose first 512 tokens (all the cross-encoder sees) are
+# preamble, not requirements — so we feed this curated requirements summary
+# instead. Front-loaded with the hard requirements that actually discriminate.
+rerank_text: >-
+  Senior AI Engineer owning the ranking, retrieval and candidate-job matching
+  intelligence layer of a product. Must have production experience with
+  embeddings-based retrieval (sentence-transformers, BGE, E5, OpenAI embeddings)
+  deployed to real users, and with vector databases / hybrid search
+  infrastructure (FAISS, Pinecone, Weaviate, Qdrant, Milvus, OpenSearch,
+  Elasticsearch). Strong Python. Hands-on designing evaluation frameworks for
+  ranking systems: NDCG, MRR, MAP, offline-to-online correlation, A/B testing.
+  Built end-to-end search, ranking or recommendation systems at product
+  companies (not pure services/consulting, not pure research). Nice to have:
+  LLM fine-tuning (LoRA, QLoRA, PEFT), learning-to-rank (XGBoost or neural),
+  RAG, distributed systems. NOT a fit: keyword-only profiles, marketing/HR/sales
+  titles, computer vision / speech / robotics as primary specialization,
+  title-chasing job hoppers, or candidates inactive on the platform.
+
 queries:
   - "Senior AI engineer building production search and information retrieval systems"
   - "Machine learning engineer working on ranking and learning-to-rank models"
