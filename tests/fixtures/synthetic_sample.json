@@ -1,0 +1,1576 @@
+[
+  {
+    "candidate_id": "AI001",
+    "headline": "Senior AI Engineer building production search & retrieval",
+    "summary": "Senior AI Engineer specializing in information retrieval, semantic search and learning-to-rank. Built RAG pipelines, hybrid BM25 + dense retrieval with FAISS, and cross-encoder reranking serving low-latency relevance at scale.",
+    "location": "Pune, India",
+    "years_of_experience": 7,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Senior ML Engineer",
+        "company": "Razorpay",
+        "description": "Owned ranking and retrieval: embeddings, FAISS vector search, learning-to-rank, NDCG/MRR evaluation, RAG with LLMs.",
+        "duration_months": 36,
+        "start_date": "2023-01-01"
+      },
+      {
+        "title": "ML Engineer",
+        "company": "Freshworks",
+        "description": "Built recommendation systems and semantic search with sentence-transformers and Elasticsearch; A/B tested ranking.",
+        "duration_months": 30,
+        "start_date": "2020-06-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 25,
+        "duration_months": 40
+      },
+      {
+        "name": "FAISS",
+        "proficiency": "advanced",
+        "endorsements": 15,
+        "duration_months": 30
+      },
+      {
+        "name": "Information Retrieval",
+        "proficiency": "expert",
+        "endorsements": 20,
+        "duration_months": 36
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 24
+      },
+      {
+        "name": "Learning-to-Rank",
+        "proficiency": "advanced",
+        "endorsements": 11,
+        "duration_months": 28
+      },
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 40,
+        "duration_months": 60
+      },
+      {
+        "name": "PyTorch",
+        "proficiency": "advanced",
+        "endorsements": 18,
+        "duration_months": 36
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "tier": "tier_1",
+        "start_year": 2014,
+        "end_year": 2018
+      }
+    ]
+  },
+  {
+    "candidate_id": "AI002",
+    "headline": "Senior AI Engineer building production search & retrieval",
+    "summary": "Senior AI Engineer specializing in information retrieval, semantic search and learning-to-rank. Built RAG pipelines, hybrid BM25 + dense retrieval with FAISS, and cross-encoder reranking serving low-latency relevance at scale.",
+    "location": "Noida, India",
+    "years_of_experience": 8,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Senior ML Engineer",
+        "company": "Sprinklr",
+        "description": "Owned ranking and retrieval: embeddings, FAISS vector search, learning-to-rank, NDCG/MRR evaluation, RAG with LLMs.",
+        "duration_months": 36,
+        "start_date": "2023-01-01"
+      },
+      {
+        "title": "ML Engineer",
+        "company": "Freshworks",
+        "description": "Built recommendation systems and semantic search with sentence-transformers and Elasticsearch; A/B tested ranking.",
+        "duration_months": 30,
+        "start_date": "2020-06-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 25,
+        "duration_months": 40
+      },
+      {
+        "name": "FAISS",
+        "proficiency": "advanced",
+        "endorsements": 15,
+        "duration_months": 30
+      },
+      {
+        "name": "Information Retrieval",
+        "proficiency": "expert",
+        "endorsements": 20,
+        "duration_months": 36
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 24
+      },
+      {
+        "name": "Learning-to-Rank",
+        "proficiency": "advanced",
+        "endorsements": 11,
+        "duration_months": 28
+      },
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 40,
+        "duration_months": 60
+      },
+      {
+        "name": "PyTorch",
+        "proficiency": "advanced",
+        "endorsements": 18,
+        "duration_months": 36
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "tier": "tier_1",
+        "start_year": 2014,
+        "end_year": 2018
+      }
+    ]
+  },
+  {
+    "candidate_id": "AI003",
+    "headline": "Senior AI Engineer building production search & retrieval",
+    "summary": "Senior AI Engineer specializing in information retrieval, semantic search and learning-to-rank. Built RAG pipelines, hybrid BM25 + dense retrieval with FAISS, and cross-encoder reranking serving low-latency relevance at scale.",
+    "location": "Bangalore, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Senior ML Engineer",
+        "company": "Flipkart",
+        "description": "Owned ranking and retrieval: embeddings, FAISS vector search, learning-to-rank, NDCG/MRR evaluation, RAG with LLMs.",
+        "duration_months": 36,
+        "start_date": "2023-01-01"
+      },
+      {
+        "title": "ML Engineer",
+        "company": "Freshworks",
+        "description": "Built recommendation systems and semantic search with sentence-transformers and Elasticsearch; A/B tested ranking.",
+        "duration_months": 30,
+        "start_date": "2020-06-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 25,
+        "duration_months": 40
+      },
+      {
+        "name": "FAISS",
+        "proficiency": "advanced",
+        "endorsements": 15,
+        "duration_months": 30
+      },
+      {
+        "name": "Information Retrieval",
+        "proficiency": "expert",
+        "endorsements": 20,
+        "duration_months": 36
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 24
+      },
+      {
+        "name": "Learning-to-Rank",
+        "proficiency": "advanced",
+        "endorsements": 11,
+        "duration_months": 28
+      },
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 40,
+        "duration_months": 60
+      },
+      {
+        "name": "PyTorch",
+        "proficiency": "advanced",
+        "endorsements": 18,
+        "duration_months": 36
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "tier": "tier_2",
+        "start_year": 2014,
+        "end_year": 2018
+      }
+    ]
+  },
+  {
+    "candidate_id": "AI004",
+    "headline": "Senior AI Engineer building production search & retrieval",
+    "summary": "Senior AI Engineer specializing in information retrieval, semantic search and learning-to-rank. Built RAG pipelines, hybrid BM25 + dense retrieval with FAISS, and cross-encoder reranking serving low-latency relevance at scale.",
+    "location": "Hyderabad, India",
+    "years_of_experience": 7,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Senior ML Engineer",
+        "company": "Microsoft",
+        "description": "Owned ranking and retrieval: embeddings, FAISS vector search, learning-to-rank, NDCG/MRR evaluation, RAG with LLMs.",
+        "duration_months": 36,
+        "start_date": "2023-01-01"
+      },
+      {
+        "title": "ML Engineer",
+        "company": "Freshworks",
+        "description": "Built recommendation systems and semantic search with sentence-transformers and Elasticsearch; A/B tested ranking.",
+        "duration_months": 30,
+        "start_date": "2020-06-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 25,
+        "duration_months": 40
+      },
+      {
+        "name": "FAISS",
+        "proficiency": "advanced",
+        "endorsements": 15,
+        "duration_months": 30
+      },
+      {
+        "name": "Information Retrieval",
+        "proficiency": "expert",
+        "endorsements": 20,
+        "duration_months": 36
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 24
+      },
+      {
+        "name": "Learning-to-Rank",
+        "proficiency": "advanced",
+        "endorsements": 11,
+        "duration_months": 28
+      },
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 40,
+        "duration_months": 60
+      },
+      {
+        "name": "PyTorch",
+        "proficiency": "advanced",
+        "endorsements": 18,
+        "duration_months": 36
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "tier": "tier_1",
+        "start_year": 2014,
+        "end_year": 2018
+      }
+    ]
+  },
+  {
+    "candidate_id": "AI005",
+    "headline": "Senior AI Engineer building production search & retrieval",
+    "summary": "Senior AI Engineer specializing in information retrieval, semantic search and learning-to-rank. Built RAG pipelines, hybrid BM25 + dense retrieval with FAISS, and cross-encoder reranking serving low-latency relevance at scale.",
+    "location": "Pune, India",
+    "years_of_experience": 8,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Senior ML Engineer",
+        "company": "Wayfair",
+        "description": "Owned ranking and retrieval: embeddings, FAISS vector search, learning-to-rank, NDCG/MRR evaluation, RAG with LLMs.",
+        "duration_months": 36,
+        "start_date": "2023-01-01"
+      },
+      {
+        "title": "ML Engineer",
+        "company": "Freshworks",
+        "description": "Built recommendation systems and semantic search with sentence-transformers and Elasticsearch; A/B tested ranking.",
+        "duration_months": 30,
+        "start_date": "2020-06-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 25,
+        "duration_months": 40
+      },
+      {
+        "name": "FAISS",
+        "proficiency": "advanced",
+        "endorsements": 15,
+        "duration_months": 30
+      },
+      {
+        "name": "Information Retrieval",
+        "proficiency": "expert",
+        "endorsements": 20,
+        "duration_months": 36
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 24
+      },
+      {
+        "name": "Learning-to-Rank",
+        "proficiency": "advanced",
+        "endorsements": 11,
+        "duration_months": 28
+      },
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 40,
+        "duration_months": 60
+      },
+      {
+        "name": "PyTorch",
+        "proficiency": "advanced",
+        "endorsements": 18,
+        "duration_months": 36
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "tier": "tier_2",
+        "start_year": 2014,
+        "end_year": 2018
+      }
+    ]
+  },
+  {
+    "candidate_id": "SWE001",
+    "headline": "Senior Software Engineer",
+    "summary": "Backend engineer who pivoted into ML and search relevance.",
+    "location": "Bangalore, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Software Engineer",
+        "company": "Zomato",
+        "description": "Worked on search ranking and retrieval features; built embeddings-based recommendation and A/B tested relevance.",
+        "duration_months": 40,
+        "start_date": "2021-03-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 30,
+        "duration_months": 50
+      },
+      {
+        "name": "Elasticsearch",
+        "proficiency": "advanced",
+        "endorsements": 9,
+        "duration_months": 24
+      },
+      {
+        "name": "Vector Search",
+        "proficiency": "intermediate",
+        "endorsements": 6,
+        "duration_months": 14
+      },
+      {
+        "name": "XGBoost",
+        "proficiency": "advanced",
+        "endorsements": 8,
+        "duration_months": 20
+      }
+    ],
+    "education": [
+      {
+        "institution": "BITS Pilani",
+        "tier": "tier_2",
+        "start_year": 2013,
+        "end_year": 2017
+      }
+    ]
+  },
+  {
+    "candidate_id": "SWE002",
+    "headline": "Senior Software Engineer",
+    "summary": "Backend engineer who pivoted into ML and search relevance.",
+    "location": "Bangalore, India",
+    "years_of_experience": 7,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Software Engineer",
+        "company": "Zomato",
+        "description": "Worked on search ranking and retrieval features; built embeddings-based recommendation and A/B tested relevance.",
+        "duration_months": 40,
+        "start_date": "2021-03-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 30,
+        "duration_months": 50
+      },
+      {
+        "name": "Elasticsearch",
+        "proficiency": "advanced",
+        "endorsements": 9,
+        "duration_months": 24
+      },
+      {
+        "name": "Vector Search",
+        "proficiency": "intermediate",
+        "endorsements": 6,
+        "duration_months": 14
+      },
+      {
+        "name": "XGBoost",
+        "proficiency": "advanced",
+        "endorsements": 8,
+        "duration_months": 20
+      }
+    ],
+    "education": [
+      {
+        "institution": "BITS Pilani",
+        "tier": "tier_2",
+        "start_year": 2013,
+        "end_year": 2017
+      }
+    ]
+  },
+  {
+    "candidate_id": "SWE003",
+    "headline": "Senior Software Engineer",
+    "summary": "Backend engineer who pivoted into ML and search relevance.",
+    "location": "Bangalore, India",
+    "years_of_experience": 8,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Software Engineer",
+        "company": "Zomato",
+        "description": "Worked on search ranking and retrieval features; built embeddings-based recommendation and A/B tested relevance.",
+        "duration_months": 40,
+        "start_date": "2021-03-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 30,
+        "duration_months": 50
+      },
+      {
+        "name": "Elasticsearch",
+        "proficiency": "advanced",
+        "endorsements": 9,
+        "duration_months": 24
+      },
+      {
+        "name": "Vector Search",
+        "proficiency": "intermediate",
+        "endorsements": 6,
+        "duration_months": 14
+      },
+      {
+        "name": "XGBoost",
+        "proficiency": "advanced",
+        "endorsements": 8,
+        "duration_months": 20
+      }
+    ],
+    "education": [
+      {
+        "institution": "BITS Pilani",
+        "tier": "tier_2",
+        "start_year": 2013,
+        "end_year": 2017
+      }
+    ]
+  },
+  {
+    "candidate_id": "SWE004",
+    "headline": "Senior Software Engineer",
+    "summary": "Backend engineer who pivoted into ML and search relevance.",
+    "location": "Bangalore, India",
+    "years_of_experience": 9,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Software Engineer",
+        "company": "Zomato",
+        "description": "Worked on search ranking and retrieval features; built embeddings-based recommendation and A/B tested relevance.",
+        "duration_months": 40,
+        "start_date": "2021-03-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 30,
+        "duration_months": 50
+      },
+      {
+        "name": "Elasticsearch",
+        "proficiency": "advanced",
+        "endorsements": 9,
+        "duration_months": 24
+      },
+      {
+        "name": "Vector Search",
+        "proficiency": "intermediate",
+        "endorsements": 6,
+        "duration_months": 14
+      },
+      {
+        "name": "XGBoost",
+        "proficiency": "advanced",
+        "endorsements": 8,
+        "duration_months": 20
+      }
+    ],
+    "education": [
+      {
+        "institution": "BITS Pilani",
+        "tier": "tier_2",
+        "start_year": 2013,
+        "end_year": 2017
+      }
+    ]
+  },
+  {
+    "candidate_id": "DE001",
+    "headline": "Data Engineer",
+    "summary": "Data pipelines and infrastructure; some ML adjacency.",
+    "location": "Chennai, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Data Engineer",
+        "company": "Cloudera",
+        "description": "Built ETL pipelines, Spark jobs, and feature stores.",
+        "duration_months": 36,
+        "start_date": "2022-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 30
+      },
+      {
+        "name": "Feature Engineering",
+        "proficiency": "intermediate",
+        "endorsements": 5,
+        "duration_months": 12
+      }
+    ],
+    "education": [
+      {
+        "institution": "VIT",
+        "tier": "tier_3",
+        "start_year": 2014,
+        "end_year": 2018
+      }
+    ]
+  },
+  {
+    "candidate_id": "DE002",
+    "headline": "Data Engineer",
+    "summary": "Data pipelines and infrastructure; some ML adjacency.",
+    "location": "Chennai, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Data Engineer",
+        "company": "Cloudera",
+        "description": "Built ETL pipelines, Spark jobs, and feature stores.",
+        "duration_months": 36,
+        "start_date": "2022-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 30
+      },
+      {
+        "name": "Feature Engineering",
+        "proficiency": "intermediate",
+        "endorsements": 5,
+        "duration_months": 12
+      }
+    ],
+    "education": [
+      {
+        "institution": "VIT",
+        "tier": "tier_3",
+        "start_year": 2014,
+        "end_year": 2018
+      }
+    ]
+  },
+  {
+    "candidate_id": "DE003",
+    "headline": "Data Engineer",
+    "summary": "Data pipelines and infrastructure; some ML adjacency.",
+    "location": "Chennai, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Data Engineer",
+        "company": "Cloudera",
+        "description": "Built ETL pipelines, Spark jobs, and feature stores.",
+        "duration_months": 36,
+        "start_date": "2022-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 30
+      },
+      {
+        "name": "Feature Engineering",
+        "proficiency": "intermediate",
+        "endorsements": 5,
+        "duration_months": 12
+      }
+    ],
+    "education": [
+      {
+        "institution": "VIT",
+        "tier": "tier_3",
+        "start_year": 2014,
+        "end_year": 2018
+      }
+    ]
+  },
+  {
+    "candidate_id": "D001",
+    "headline": "Marketing Manager",
+    "summary": "AI machine learning deep learning NLP RAG embeddings FAISS vector search transformers LLM information retrieval ranking ",
+    "location": "Pune, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Marketing Manager",
+        "company": "GrowthCo",
+        "description": "General duties.",
+        "duration_months": 48,
+        "start_date": "2021-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 1,
+        "duration_months": 2
+      },
+      {
+        "name": "FAISS",
+        "proficiency": "expert",
+        "endorsements": 0,
+        "duration_months": 1
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 2
+      },
+      {
+        "name": "Information Retrieval",
+        "proficiency": "advanced",
+        "endorsements": 0,
+        "duration_months": 1
+      }
+    ],
+    "education": [
+      {
+        "institution": "Local College",
+        "tier": "tier_4",
+        "start_year": 2012,
+        "end_year": 2016
+      }
+    ]
+  },
+  {
+    "candidate_id": "D002",
+    "headline": "Mechanical Engineer",
+    "summary": "AI machine learning deep learning NLP RAG embeddings FAISS vector search transformers LLM information retrieval ranking ",
+    "location": "Pune, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Mechanical Engineer",
+        "company": "Tata Motors",
+        "description": "General duties.",
+        "duration_months": 48,
+        "start_date": "2021-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 1,
+        "duration_months": 2
+      },
+      {
+        "name": "FAISS",
+        "proficiency": "expert",
+        "endorsements": 0,
+        "duration_months": 1
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 2
+      },
+      {
+        "name": "Information Retrieval",
+        "proficiency": "advanced",
+        "endorsements": 0,
+        "duration_months": 1
+      }
+    ],
+    "education": [
+      {
+        "institution": "Local College",
+        "tier": "tier_4",
+        "start_year": 2012,
+        "end_year": 2016
+      }
+    ]
+  },
+  {
+    "candidate_id": "D003",
+    "headline": "Graphic Designer",
+    "summary": "AI machine learning deep learning NLP RAG embeddings FAISS vector search transformers LLM information retrieval ranking ",
+    "location": "Pune, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Graphic Designer",
+        "company": "PixelWorks",
+        "description": "General duties.",
+        "duration_months": 48,
+        "start_date": "2021-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 1,
+        "duration_months": 2
+      },
+      {
+        "name": "FAISS",
+        "proficiency": "expert",
+        "endorsements": 0,
+        "duration_months": 1
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 2
+      },
+      {
+        "name": "Information Retrieval",
+        "proficiency": "advanced",
+        "endorsements": 0,
+        "duration_months": 1
+      }
+    ],
+    "education": [
+      {
+        "institution": "Local College",
+        "tier": "tier_4",
+        "start_year": 2012,
+        "end_year": 2016
+      }
+    ]
+  },
+  {
+    "candidate_id": "D004",
+    "headline": "QA Engineer",
+    "summary": "AI machine learning deep learning NLP RAG embeddings FAISS vector search transformers LLM information retrieval ranking ",
+    "location": "Pune, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "QA Engineer",
+        "company": "TestLabs",
+        "description": "General duties.",
+        "duration_months": 48,
+        "start_date": "2021-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 1,
+        "duration_months": 2
+      },
+      {
+        "name": "FAISS",
+        "proficiency": "expert",
+        "endorsements": 0,
+        "duration_months": 1
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 2
+      },
+      {
+        "name": "Information Retrieval",
+        "proficiency": "advanced",
+        "endorsements": 0,
+        "duration_months": 1
+      }
+    ],
+    "education": [
+      {
+        "institution": "Local College",
+        "tier": "tier_4",
+        "start_year": 2012,
+        "end_year": 2016
+      }
+    ]
+  },
+  {
+    "candidate_id": "CON001",
+    "headline": "Software Engineer",
+    "summary": "Worked across client projects in services.",
+    "location": "Pune, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Software Engineer",
+        "company": "Infosys",
+        "description": "Java/.NET delivery for clients.",
+        "duration_months": 60,
+        "start_date": "2019-01-01"
+      },
+      {
+        "title": "Systems Engineer",
+        "company": "Infosys",
+        "description": "Support and maintenance.",
+        "duration_months": 24,
+        "start_date": "2017-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "intermediate",
+        "endorsements": 6,
+        "duration_months": 20
+      },
+      {
+        "name": "Java",
+        "proficiency": "advanced",
+        "endorsements": 10,
+        "duration_months": 40
+      }
+    ],
+    "education": [
+      {
+        "institution": "Anna University",
+        "tier": "tier_3",
+        "start_year": 2012,
+        "end_year": 2016
+      }
+    ]
+  },
+  {
+    "candidate_id": "CON002",
+    "headline": "Software Engineer",
+    "summary": "Worked across client projects in services.",
+    "location": "Pune, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "Software Engineer",
+        "company": "TCS",
+        "description": "Java/.NET delivery for clients.",
+        "duration_months": 60,
+        "start_date": "2019-01-01"
+      },
+      {
+        "title": "Systems Engineer",
+        "company": "TCS",
+        "description": "Support and maintenance.",
+        "duration_months": 24,
+        "start_date": "2017-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "intermediate",
+        "endorsements": 6,
+        "duration_months": 20
+      },
+      {
+        "name": "Java",
+        "proficiency": "advanced",
+        "endorsements": 10,
+        "duration_months": 40
+      }
+    ],
+    "education": [
+      {
+        "institution": "Anna University",
+        "tier": "tier_3",
+        "start_year": 2012,
+        "end_year": 2016
+      }
+    ]
+  },
+  {
+    "candidate_id": "ABR001",
+    "headline": "Machine Learning Engineer",
+    "summary": "Search and retrieval engineer with RAG and embeddings.",
+    "location": "London, UK",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": false,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "ML Engineer",
+        "company": "Spotify",
+        "description": "Recommendation and retrieval; embeddings, FAISS.",
+        "duration_months": 36,
+        "start_date": "2022-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 20,
+        "duration_months": 36
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 10,
+        "duration_months": 20
+      },
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 30,
+        "duration_months": 48
+      }
+    ],
+    "education": [
+      {
+        "institution": "ETH Zurich",
+        "tier": "tier_1",
+        "start_year": 2013,
+        "end_year": 2017
+      }
+    ]
+  },
+  {
+    "candidate_id": "ABR002",
+    "headline": "Machine Learning Engineer",
+    "summary": "Search and retrieval engineer with RAG and embeddings.",
+    "location": "Berlin, Germany",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": false,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "ML Engineer",
+        "company": "Spotify",
+        "description": "Recommendation and retrieval; embeddings, FAISS.",
+        "duration_months": 36,
+        "start_date": "2022-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 20,
+        "duration_months": 36
+      },
+      {
+        "name": "RAG",
+        "proficiency": "advanced",
+        "endorsements": 10,
+        "duration_months": 20
+      },
+      {
+        "name": "Python",
+        "proficiency": "expert",
+        "endorsements": 30,
+        "duration_months": 48
+      }
+    ],
+    "education": [
+      {
+        "institution": "ETH Zurich",
+        "tier": "tier_1",
+        "start_year": 2013,
+        "end_year": 2017
+      }
+    ]
+  },
+  {
+    "candidate_id": "HP1",
+    "headline": "AI Engineer",
+    "summary": "Embeddings RAG FAISS retrieval ranking.",
+    "location": "Pune, India",
+    "years_of_experience": 2,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "ML Engineer",
+        "company": "Acme",
+        "description": "ranking retrieval embeddings RAG",
+        "duration_months": 200,
+        "start_date": "2010-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 15,
+        "duration_months": 36
+      }
+    ],
+    "education": []
+  },
+  {
+    "candidate_id": "HP2",
+    "headline": "AI Engineer",
+    "summary": "Information retrieval embeddings FAISS RAG ranking search.",
+    "location": "Pune, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "ML Engineer",
+        "company": "Acme",
+        "description": "retrieval ranking embeddings",
+        "duration_months": 30,
+        "start_date": "2023-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 20,
+        "duration_months": 2
+      },
+      {
+        "name": "FAISS",
+        "proficiency": "advanced",
+        "endorsements": 18,
+        "duration_months": 1
+      },
+      {
+        "name": "RAG",
+        "proficiency": "expert",
+        "endorsements": 22,
+        "duration_months": 3
+      },
+      {
+        "name": "Information Retrieval",
+        "proficiency": "advanced",
+        "endorsements": 19,
+        "duration_months": 2
+      },
+      {
+        "name": "Vector Search",
+        "proficiency": "expert",
+        "endorsements": 17,
+        "duration_months": 1
+      }
+    ],
+    "education": []
+  },
+  {
+    "candidate_id": "HP3",
+    "headline": "AI Engineer",
+    "summary": "retrieval ranking embeddings RAG search relevance",
+    "location": "Pune, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "ML Engineer",
+        "company": "Acme",
+        "description": "retrieval ranking embeddings RAG",
+        "duration_months": 36,
+        "start_date": "2022-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Skill0",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill1",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill2",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill3",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill4",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill5",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill6",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill7",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill8",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill9",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill10",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      },
+      {
+        "name": "Skill11",
+        "proficiency": "advanced",
+        "endorsements": 1,
+        "duration_months": 24
+      }
+    ],
+    "education": []
+  },
+  {
+    "candidate_id": "HP4",
+    "headline": "AI Engineer",
+    "summary": "embeddings retrieval ranking RAG",
+    "location": "Pune, India",
+    "years_of_experience": 5,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "ML Engineer",
+        "company": "Acme",
+        "description": "retrieval ranking",
+        "duration_months": 0,
+        "start_date": "2022-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "expert",
+        "endorsements": 12,
+        "duration_months": 30
+      }
+    ],
+    "education": []
+  },
+  {
+    "candidate_id": "HP5",
+    "headline": "AI Engineer",
+    "summary": "embeddings retrieval ranking RAG FAISS",
+    "location": "Pune, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.6,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 5,
+    "profile_views_received_30d": 20,
+    "career_history": [
+      {
+        "title": "ML Engineer",
+        "company": "Acme",
+        "description": "retrieval ranking embeddings",
+        "duration_months": 36,
+        "start_date": "2022-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "advanced",
+        "endorsements": 10,
+        "duration_months": 30
+      }
+    ],
+    "education": [
+      {
+        "institution": "Some University",
+        "tier": "tier_2",
+        "start_year": 2008,
+        "end_year": 2020
+      }
+    ]
+  },
+  {
+    "candidate_id": "HP6",
+    "headline": "AI Engineer",
+    "summary": "embeddings retrieval ranking RAG",
+    "location": "Pune, India",
+    "years_of_experience": 6,
+    "last_active_date": "2026-06-01",
+    "recruiter_response_rate": 0.95,
+    "profile_completeness_score": 85,
+    "open_to_work_flag": true,
+    "willing_to_relocate": true,
+    "notice_period_days": 30,
+    "github_activity_score": 60,
+    "interview_completion_rate": 0.7,
+    "applications_submitted_30d": 0,
+    "profile_views_received_30d": 0,
+    "career_history": [
+      {
+        "title": "ML Engineer",
+        "company": "Acme",
+        "description": "retrieval ranking embeddings",
+        "duration_months": 36,
+        "start_date": "2022-01-01"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Embeddings",
+        "proficiency": "advanced",
+        "endorsements": 10,
+        "duration_months": 30
+      }
+    ],
+    "education": []
+  }
+]
