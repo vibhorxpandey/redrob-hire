@@ -1,0 +1,63 @@
+# Location scoring. Matching is case-insensitive substring against the
+# candidate location string. Resolution order in location.py:
+#   1. top_priority cities          -> 1.0
+#   2. tier_metro cities            -> 0.85
+#   3. other India + relocate flag  -> 0.7  / without flag -> 0.4
+#   4. outside India                -> 0.15
+
+top_priority:        # Redrob hubs
+  score: 1.0
+  cities:
+    - Pune
+    - Noida
+
+tier_metro:
+  score: 0.85
+  cities:
+    - Delhi
+    - New Delhi
+    - Delhi NCR
+    - NCR
+    - Gurgaon
+    - Gurugram
+    - Mumbai
+    - Navi Mumbai
+    - Hyderabad
+    - Bangalore
+    - Bengaluru
+
+other_india_relocate:
+  score: 0.7
+other_india_no_relocate:
+  score: 0.4
+outside_india:
+  score: 0.15
+
+# Tokens used to decide "is this an India location at all". If none of
+# these India markers match AND the string is non-empty, treat as outside.
+india_markers:
+  - India
+  - Pune
+  - Noida
+  - Delhi
+  - NCR
+  - Gurgaon
+  - Gurugram
+  - Mumbai
+  - Hyderabad
+  - Bangalore
+  - Bengaluru
+  - Chennai
+  - Kolkata
+  - Ahmedabad
+  - Jaipur
+  - Indore
+  - Kochi
+  - Chandigarh
+  - Coimbatore
+  - Nagpur
+  - Lucknow
+  - Bhubaneswar
+  - Thiruvananthapuram
+  - Vizag
+  - Visakhapatnam

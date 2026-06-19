@@ -1,0 +1,20 @@
+# Mass-staffing consulting firms. career_trajectory applies -0.4 when a
+# candidate's ENTIRE career history is at firms on this list. Matching is
+# case-insensitive substring against career_history.company.
+consulting_firms:
+  - TCS
+  - Tata Consultancy Services
+  - Infosys
+  - Wipro
+  - Tech Mahindra
+  - HCL
+  - HCLTech
+  - Mindtree
+  - Cognizant
+  - Capgemini
+  - Accenture
+  - LTIMindtree
+  - L&T Infotech
+  - Mphasis
+  - Hexaware
+  - Birlasoft
