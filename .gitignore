@@ -11,3 +11,7 @@ venv/
 
 # Submission artifact — uploaded to the portal, not tracked
 submission.csv
+
+# Vendored copies created by sandbox/prepare_space.sh for HF Space deploy
+sandbox/src/
+sandbox/data/
