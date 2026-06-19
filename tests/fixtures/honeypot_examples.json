@@ -1,0 +1,121 @@
+[
+  {
+    "_label": "clean_no_flags",
+    "_expected_flags": 0,
+    "candidate_id": "CLEAN1",
+    "years_of_experience": 6,
+    "recruiter_response_rate": 0.5,
+    "applications_submitted_30d": 4,
+    "profile_views_received_30d": 30,
+    "career_history": [
+      {"title": "ML Engineer", "company": "Acme", "duration_months": 36, "start_date": "2022-01-01"},
+      {"title": "Data Scientist", "company": "Beta", "duration_months": 24, "start_date": "2019-01-01"}
+    ],
+    "skills": [
+      {"name": "Embeddings", "proficiency": "expert", "endorsements": 20, "duration_months": 30},
+      {"name": "FAISS", "proficiency": "advanced", "endorsements": 12, "duration_months": 24}
+    ],
+    "education": [{"institution": "IIT", "tier": "tier_1", "start_year": 2014, "end_year": 2018}]
+  },
+  {
+    "_label": "rule1_tenure",
+    "_expected_flags": 1,
+    "candidate_id": "HP_R1",
+    "years_of_experience": 2,
+    "career_history": [
+      {"title": "ML Engineer", "company": "Acme", "duration_months": 200, "start_date": "2010-01-01"}
+    ],
+    "skills": [{"name": "Embeddings", "proficiency": "expert", "endorsements": 15, "duration_months": 36}]
+  },
+  {
+    "_label": "rule2_short_strong_skills",
+    "_expected_flags": 1,
+    "candidate_id": "HP_R2",
+    "years_of_experience": 3,
+    "career_history": [
+      {"title": "ML Engineer", "company": "Acme", "duration_months": 30, "start_date": "2023-01-01"}
+    ],
+    "skills": [
+      {"name": "Embeddings", "proficiency": "expert", "endorsements": 20, "duration_months": 2},
+      {"name": "FAISS", "proficiency": "advanced", "endorsements": 18, "duration_months": 1},
+      {"name": "RAG", "proficiency": "expert", "endorsements": 22, "duration_months": 3},
+      {"name": "IR", "proficiency": "advanced", "endorsements": 19, "duration_months": 2},
+      {"name": "VS", "proficiency": "expert", "endorsements": 17, "duration_months": 1}
+    ]
+  },
+  {
+    "_label": "rule3_skill_spam",
+    "_expected_flags": 1,
+    "candidate_id": "HP_R3",
+    "years_of_experience": 5,
+    "career_history": [
+      {"title": "ML Engineer", "company": "Acme", "duration_months": 36, "start_date": "2022-01-01"}
+    ],
+    "skills": [
+      {"name": "S1", "proficiency": "intermediate", "endorsements": 1, "duration_months": 24},
+      {"name": "S2", "proficiency": "intermediate", "endorsements": 1, "duration_months": 24},
+      {"name": "S3", "proficiency": "intermediate", "endorsements": 2, "duration_months": 24},
+      {"name": "S4", "proficiency": "intermediate", "endorsements": 1, "duration_months": 24},
+      {"name": "S5", "proficiency": "intermediate", "endorsements": 0, "duration_months": 24},
+      {"name": "S6", "proficiency": "intermediate", "endorsements": 2, "duration_months": 24},
+      {"name": "S7", "proficiency": "intermediate", "endorsements": 1, "duration_months": 24},
+      {"name": "S8", "proficiency": "intermediate", "endorsements": 0, "duration_months": 24},
+      {"name": "S9", "proficiency": "intermediate", "endorsements": 2, "duration_months": 24},
+      {"name": "S10", "proficiency": "intermediate", "endorsements": 1, "duration_months": 24},
+      {"name": "S11", "proficiency": "intermediate", "endorsements": 2, "duration_months": 24}
+    ]
+  },
+  {
+    "_label": "rule4_no_tenure",
+    "_expected_flags": 1,
+    "candidate_id": "HP_R4",
+    "years_of_experience": 5,
+    "career_history": [
+      {"title": "ML Engineer", "company": "Acme", "duration_months": 0, "start_date": "2022-01-01"}
+    ],
+    "skills": [{"name": "Embeddings", "proficiency": "expert", "endorsements": 12, "duration_months": 30}]
+  },
+  {
+    "_label": "rule5_education_span",
+    "_expected_flags": 1,
+    "candidate_id": "HP_R5",
+    "years_of_experience": 5,
+    "career_history": [
+      {"title": "ML Engineer", "company": "Acme", "duration_months": 36, "start_date": "2022-01-01"}
+    ],
+    "skills": [{"name": "Embeddings", "proficiency": "advanced", "endorsements": 10, "duration_months": 30}],
+    "education": [{"institution": "Some Univ", "tier": "tier_2", "start_year": 2008, "end_year": 2020}]
+  },
+  {
+    "_label": "rule6_response_no_activity",
+    "_expected_flags": 1,
+    "candidate_id": "HP_R6",
+    "years_of_experience": 5,
+    "recruiter_response_rate": 0.95,
+    "applications_submitted_30d": 0,
+    "profile_views_received_30d": 0,
+    "career_history": [
+      {"title": "ML Engineer", "company": "Acme", "duration_months": 36, "start_date": "2022-01-01"}
+    ],
+    "skills": [{"name": "Embeddings", "proficiency": "advanced", "endorsements": 10, "duration_months": 30}]
+  },
+  {
+    "_label": "multi_flag_hard_kill",
+    "_expected_flags": 4,
+    "candidate_id": "HP_MULTI",
+    "years_of_experience": 2,
+    "recruiter_response_rate": 0.95,
+    "applications_submitted_30d": 0,
+    "profile_views_received_30d": 0,
+    "career_history": [
+      {"title": "ML Engineer", "company": "Acme", "duration_months": 200, "start_date": "2010-01-01"}
+    ],
+    "skills": [
+      {"name": "Embeddings", "proficiency": "expert", "endorsements": 20, "duration_months": 2},
+      {"name": "FAISS", "proficiency": "advanced", "endorsements": 18, "duration_months": 1},
+      {"name": "RAG", "proficiency": "expert", "endorsements": 22, "duration_months": 3},
+      {"name": "IR", "proficiency": "advanced", "endorsements": 19, "duration_months": 2}
+    ],
+    "education": [{"institution": "Some Univ", "tier": "tier_2", "start_year": 2008, "end_year": 2020}]
+  }
+]
