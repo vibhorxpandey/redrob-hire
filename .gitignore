@@ -9,6 +9,9 @@ __pycache__/
 .venv/
 venv/
 
+# Local IDE / harness settings
+.claude/
+
 # Submission artifact — uploaded to the portal, not tracked
 submission.csv
 
