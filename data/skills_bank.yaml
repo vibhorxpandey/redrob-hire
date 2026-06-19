@@ -1,0 +1,81 @@
+# Skill banks for skills_depth_weighted scoring.
+# Matching is case-insensitive and normalized (lowercase, alnum tokens).
+# category_weight is applied to each skill's trust-weighted contribution.
+
+proficiency_weights:
+  expert: 1.0
+  advanced: 0.75
+  intermediate: 0.4
+  beginner: 0.15
+
+# CORE skills (category_weight 1.0) — directly on-target for the
+# IR / search / RAG Senior AI Engineer role.
+core:
+  weight: 1.0
+  skills:
+    - Embeddings
+    - FAISS
+    - Pinecone
+    - Qdrant
+    - Weaviate
+    - Milvus
+    - OpenSearch
+    - Elasticsearch
+    - Information Retrieval
+    - Sentence Transformers
+    - BGE
+    - BM25
+    - Hybrid Search
+    - Learning-to-Rank
+    - NDCG
+    - MRR
+    - RAG
+    - Hugging Face Transformers
+    - Vector Search
+
+# SUPPORTING skills (category_weight 0.7)
+supporting:
+  weight: 0.7
+  skills:
+    - Python
+    - MLOps
+    - MLflow
+    - scikit-learn
+    - XGBoost
+    - LightGBM
+    - Feature Engineering
+    - A/B Testing
+    - PyTorch
+    - TensorFlow
+
+# BONUS skills (category_weight 0.5)
+bonus:
+  weight: 0.5
+  skills:
+    - LoRA
+    - QLoRA
+    - PEFT
+    - Fine-tuning LLMs
+    - vLLM
+
+# NEGATIVE skills (category_weight -0.3) — JD excludes CV / speech /
+# robotics as primary specializations.
+negative:
+  weight: -0.3
+  skills:
+    - Speech Recognition
+    - TTS
+    - GANs
+    - Image Classification
+    - Object Detection
+    - Robotics
+    - ROS
+    - OpenCV
+
+# Trust multiplier params and final normalization.
+trust:
+  endorsements_full_at: 10     # min(1, endorsements / 10)
+  duration_full_at_months: 24  # min(1, duration_months / 24)
+
+normalization:
+  divide_by: 5.0               # normalize summed contributions, then clip [0,1]
