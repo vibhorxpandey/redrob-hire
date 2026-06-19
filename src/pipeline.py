@@ -33,7 +33,7 @@ class PipelineConfig:
     activity_window_days: int = 180
     honeypot_hardkill_flags: int = 4
     drop_zero_title_fit: bool = True
-    stage2_keep: int = 500          # survivors carried into the cross-encoder
+    stage2_keep: int = 250          # survivors carried into the cross-encoder
     bm25_weight: float = 0.5
     dense_weight: float = 0.5
     top_n: int = 100
