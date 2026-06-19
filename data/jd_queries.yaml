@@ -1,0 +1,28 @@
+# Hand-engineered JD sub-query bank for the bi-encoder (Stage 2).
+# At rank-time each candidate embedding is scored against ALL queries and
+# we MAX-POOL (any-facet match wins). These are embedded offline by
+# precompute_embeddings.py into artifacts/jd_query_embeddings.npy in this
+# exact order.
+job_title: "Senior AI Engineer at Redrob"
+
+queries:
+  - "Senior AI engineer building production search and information retrieval systems"
+  - "Machine learning engineer working on ranking and learning-to-rank models"
+  - "Recommendation systems engineer optimizing relevance and personalization"
+  - "Engineer building semantic search with embeddings and vector databases"
+  - "Retrieval-augmented generation (RAG) pipelines with LLMs in production"
+  - "Building and tuning vector search with FAISS, Pinecone, Qdrant, Weaviate, Milvus"
+  - "Dense retrieval and bi-encoders using sentence-transformers and BGE models"
+  - "Cross-encoder reranking to improve search result relevance"
+  - "Hybrid search combining BM25 lexical retrieval with dense embeddings"
+  - "Evaluating retrieval quality with NDCG, MRR and offline relevance metrics"
+  - "Fine-tuning transformer models with Hugging Face for NLP tasks"
+  - "Information retrieval research applied to large-scale production systems"
+  - "Elasticsearch and OpenSearch relevance tuning at scale"
+  - "MLOps deploying and monitoring ML models serving low-latency inference"
+  - "A/B testing and online experimentation for ranking and recommendation"
+  - "Feature engineering and gradient boosting (XGBoost, LightGBM) for ranking"
+  - "PyTorch deep learning for natural language understanding"
+  - "Fine-tuning large language models with LoRA, QLoRA and PEFT"
+  - "Embedding-based candidate generation and nearest-neighbor retrieval"
+  - "Python engineer with strong ML fundamentals shipping search products"
