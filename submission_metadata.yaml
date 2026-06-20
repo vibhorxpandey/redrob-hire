@@ -10,7 +10,7 @@ team_name: "Vibhor Pandey (solo)"
 primary_contact:
   name: "Vibhor Pandey"
   email: "vibhorpandey09@gmail.com"
-  phone: "TODO_PHONE"
+  phone: "+91-9473735218"
 
 team_members:
   - name: "Vibhor Pandey"
@@ -20,8 +20,8 @@ team_members:
 # ============================================================================
 # Code and reproducibility
 # ============================================================================
-github_repo: "TODO_GITHUB_URL"
-sandbox_link: "TODO_HF_SPACE_URL"
+github_repo: "https://github.com/vibhorxpandey/redrob-ranker"
+sandbox_link: "https://huggingface.co/spaces/vibhorpandey/redrob-ranker"
 reproduce_command: "python rank.py --candidates bundle/candidates.jsonl --jd bundle/job_description.md --artifacts artifacts/ --out submission.csv"
 
 # ============================================================================
@@ -36,7 +36,7 @@ compute:
   uses_gpu_for_inference: false
   has_network_during_ranking: false
   pre_computation_required: true
-  pre_computation_time_minutes: 40   # 100K candidate-embedding precompute (offline)
+  pre_computation_time_minutes: 30   # 100K candidate-embedding precompute (offline)
 
 # ============================================================================
 # AI tools declaration

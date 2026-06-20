@@ -18,7 +18,7 @@ bi-encoder retrieval, a `bge-reranker-base` cross-encoder, and a rule-weighted
 component shell — then emits a fact-grounded reason for each rank. No LLM is
 called at rank time.
 
-Source code and full methodology: **REPO_URL**
+Source code and full methodology: **https://github.com/vibhorxpandey/redrob-ranker**
 
 ## Usage
 
