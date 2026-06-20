@@ -46,11 +46,17 @@ Python 3.11+, 16 GB RAM, CPU only. No GPU, no network at rank-time. (Built and
 validated on Python 3.14 with `torch==2.11` CPU wheels; use 3.10–3.12 if your
 interpreter lacks a torch wheel.)
 
-### One-time precompute (offline, ~40 min)
+### One-time precompute (offline, ~30 min)
 ```bash
 pip install -r requirements.txt
 python precompute_embeddings.py --candidates bundle/candidates.jsonl --out artifacts/
 ```
+
+**Note on artifacts.** `artifacts/` is gitignored. The 153 MB candidate
+embeddings are deterministic from `candidates.jsonl` and the seeded
+BGE-small-en-v1.5 model, so running `precompute_embeddings.py` once reproduces
+them (~30 min on an 8-core CPU). The Stage-3 grading environment is expected to
+run this step once before invoking `rank.py`.
 
 ### Produce the submission (< 5 min on CPU)
 ```bash
