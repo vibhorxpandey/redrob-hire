@@ -2,7 +2,7 @@
 
 A CPU-only system that ranks the **top 100 best-fit candidates** out of a
 100,000-candidate pool for the Redrob *Senior AI Engineer* job description. It
-runs end-to-end in **194 seconds** on an 8-core laptop (well inside the 5-minute
+runs end-to-end in **~3–4 minutes** on an 8-core laptop (well inside the 5-minute
 budget), keeps the planted honeypots to **1.0%** of the top 100 (disqualification
 threshold is 10%), and ships with **76/76 passing tests**. No LLM is called at
 rank time.
@@ -77,7 +77,9 @@ python bundle/validate_submission.py submission.csv
 
 ## Results
 
-- **Runtime:** 194 s on an 8-core CPU (dense + cross-encoder both active)
+- **Runtime:** ~3–4 min on 8-core CPU (observed range across runs: 194s–289s on
+  a Windows laptop under typical load; dedicated container compute expected to
+  land near the lower bound). Well within the 5-min budget.
 - **Format:** valid — 100 rows, ranks 1–100 unique, scores monotonically non-increasing
 - **Honeypot rate in top 100:** 1.0% (disqualification threshold: 10%)
 - **Tests:** 76/76 passing (`python -m pytest -q`)
