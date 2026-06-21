@@ -21,7 +21,7 @@ team_members:
 # Code and reproducibility
 # ============================================================================
 github_repo: "https://github.com/vibhorxpandey/redrob-ranker"
-sandbox_link: "https://huggingface.co/spaces/vibhorpandey/redrob-ranker"
+sandbox_link: "https://colab.research.google.com/drive/144nI0hpRY0GzDoqQy586TSfED_8b9Cqq?usp=sharing"
 reproduce_command: "python rank.py --candidates bundle/candidates.jsonl --jd bundle/job_description.md --artifacts artifacts/ --out submission.csv"
 
 # ============================================================================

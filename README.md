@@ -134,7 +134,7 @@ src/
   pipeline.py  Stage 1-4 orchestration
 data/          JD queries + skill/title/city/consulting config (YAML)
 tests/         pytest suite (76 tests)
-sandbox/       Gradio app for the HuggingFace Space demo
+sandbox/       Gradio app for the sandbox demo (runs in a Colab notebook)
 bundle/        provided hackathon inputs + the official validator
 artifacts/     precomputed embeddings (gitignored; produced by precompute)
 ```
