@@ -1,10 +1,11 @@
-# HuggingFace Space dependencies — only what the demo needs (no pytest).
+# HuggingFace Space dependencies - only what the demo needs (no pytest).
+# Gradio version is controlled by sdk_version in README.md frontmatter.
 numpy==2.4.3
 pyyaml==6.0.3
 rank-bm25==0.2.2
 pydantic==2.12.5
 python-dateutil==2.9.0.post0
-sentence-transformers==5.6.0
+huggingface_hub<1.0
+sentence-transformers==3.0.1
 torch==2.11.0
-transformers==5.12.1
-gradio==4.44.0
+transformers==4.44.2
