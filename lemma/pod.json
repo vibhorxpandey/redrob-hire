@@ -1,0 +1,5 @@
+{
+  "name": "redrob-hire",
+  "description": "Recruiter screening pod: candidate intake -> deterministic JD-fit + honeypot scoring (redrob-ranker) -> honeypot auto-reject -> human review queue -> recruiter approve/reject.",
+  "format_version": 1
+}

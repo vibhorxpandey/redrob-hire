@@ -1,0 +1,37 @@
+{
+  // Grants (zero-access-by-default):
+  //  - candidates: read + write (reads the row, writes score/breakdown/honeypot/status)
+  //  - job_roles:  read (fetch the JD by matching title)
+  //  - score_candidate: function.read + function.execute (exposes it as the
+  //    `function_score_candidate` tool). That function does no table writes of its
+  //    own, so there is nothing to mirror onto this agent.
+  "name": "scorer",
+  "description": "Scores one new candidate against its applied role via the deterministic score_candidate tool, then writes the result back and sets status=scored.",
+  "instruction": { "$file": "instruction.md" },
+  "toolsets": ["POD"],
+  "input_schema": {
+    "type": "object",
+    "properties": { "candidate_id": { "type": "string" } },
+    "required": ["candidate_id"]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "candidate_id": { "type": "string" },
+      "score": { "type": "number" },
+      "honeypot_flag": { "type": "boolean" },
+      "status": { "type": "string" }
+    },
+    "required": ["candidate_id", "honeypot_flag"]
+  },
+  "permissions": {
+    "grants": [
+      { "resource_type": "datastore_table", "resource_name": "candidates",
+        "permission_ids": ["datastore.table.read", "datastore.record.read", "datastore.record.write"] },
+      { "resource_type": "datastore_table", "resource_name": "job_roles",
+        "permission_ids": ["datastore.table.read", "datastore.record.read"] },
+      { "resource_type": "function", "resource_name": "score_candidate",
+        "permission_ids": ["function.read", "function.execute"] }
+    ]
+  }
+}

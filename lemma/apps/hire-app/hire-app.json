@@ -1,0 +1,5 @@
+{
+  "name": "hire-app",
+  "description": "Recruiter app for redrob-hire: a Review Queue of in-review candidates (ranked by fit score) and a Candidate Detail screen with the score breakdown and approve/reject (submits the workflow approval gate).",
+  "public_slug": "redrob-hire"
+}

@@ -1,0 +1,26 @@
+{
+  // Shared team queue — every recruiter sees the same candidates (enable_rls:false).
+  // System columns id / created_at / updated_at are auto-managed; never declared.
+  "name": "candidates",
+  "primary_key_column": "id",
+  "enable_rls": false,
+  "visibility": "POD",
+  "columns": [
+    { "name": "name", "type": "TEXT", "required": true, "max_length": 200 },
+    { "name": "email", "type": "TEXT", "max_length": 320 },
+    { "name": "resume_url", "type": "FILE_PATH", "max_length": 500 },
+    { "name": "resume_text", "type": "TEXT", "description": "Raw resume text, or a structured candidate JSON record (see redrob_ranker.score_candidate)." },
+    { "name": "role_applied", "type": "TEXT", "max_length": 200, "description": "Must match a job_roles.title so the scorer can fetch the JD." },
+    { "name": "source", "type": "TEXT", "max_length": 120 },
+    { "name": "score", "type": "FLOAT", "description": "Final redrob-ranker fit score in [0,1]." },
+    { "name": "score_breakdown", "type": "JSON", "description": "Full per-component breakdown returned by score_candidate." },
+    { "name": "honeypot_flag", "type": "BOOLEAN", "default": false },
+    { "name": "honeypot_reason", "type": "TEXT" },
+    { "name": "status", "type": "ENUM", "required": true, "default": "new",
+      "options": ["new", "scored", "in_review", "approved", "rejected"] },
+    { "name": "reviewer_note", "type": "TEXT" },
+    { "name": "decided_by", "type": "USER" },
+    { "name": "decided_at", "type": "DATETIME" }
+  ],
+  "config": {}
+}

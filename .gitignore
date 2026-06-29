@@ -14,7 +14,31 @@ venv/
 
 # Submission artifact — uploaded to the portal, not tracked
 submission.csv
+submission.xlsx
+
+# Personal / local files — not part of the pod
+sem 3 syll.pdf
 
 # Vendored copies created by sandbox/prepare_space.sh for HF Space deploy
 sandbox/src/
 sandbox/data/
+
+# Python packaging
+*.egg-info/
+build/
+dist/
+
+# Lemma local state / secrets
+.lemma/
+*.env
+.env.local
+
+# Lemma app (Vite) — rebuilt by `lemma pods import`; never commit
+lemma/apps/**/source/node_modules/
+lemma/apps/**/source/dist/
+lemma/apps/**/source/.vite/
+
+# Model weights / HF cache (never committed)
+*.safetensors
+*.bin
+.cache/

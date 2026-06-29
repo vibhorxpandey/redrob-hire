@@ -1,0 +1,10 @@
+{
+  "title": "Senior AI Engineer",
+  "jd_text": "Senior AI Engineer \u2014 Search & Retrieval. You will own production information retrieval and ranking: hybrid BM25 + dense (bi-encoder) retrieval, cross-encoder reranking, RAG pipelines, and learning-to-rank, with rigorous offline evaluation (NDCG, MRR, MAP) and low-latency serving. Strong Python, embeddings, vector search (FAISS), and 5-9 years building ML systems in production. Bonus: semantic search, recommendation systems, and LLM application experience.",
+  "must_haves": [
+    "5+ years production ML/AI engineering",
+    "Information retrieval / ranking (BM25, dense, cross-encoder)",
+    "Embeddings + vector search (FAISS)",
+    "Strong Python"
+  ]
+}

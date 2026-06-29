@@ -1,0 +1,13 @@
+{
+  // Shared reference data — the open roles candidates are scored against.
+  "name": "job_roles",
+  "primary_key_column": "id",
+  "enable_rls": false,
+  "visibility": "POD",
+  "columns": [
+    { "name": "title", "type": "TEXT", "required": true, "unique": true, "max_length": 200 },
+    { "name": "jd_text", "type": "TEXT", "required": true, "description": "Job description fed to the cross-encoder for relevance." },
+    { "name": "must_haves", "type": "JSON", "description": "List of must-have requirements (display / future gating)." }
+  ],
+  "config": {}
+}

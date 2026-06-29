@@ -1,0 +1,8 @@
+{
+  "name": "Rohan Gupta",
+  "email": "rohan.gupta@example.com",
+  "role_applied": "Senior AI Engineer",
+  "source": "Job board",
+  "resume_text": "{\"location\": \"Chennai, India\", \"last_active_date\": \"2026-06-20\", \"recruiter_response_rate\": 0.6, \"profile_completeness_score\": 85, \"open_to_work_flag\": true, \"willing_to_relocate\": true, \"notice_period_days\": 30, \"github_activity_score\": 60, \"interview_completion_rate\": 0.7, \"applications_submitted_30d\": 5, \"profile_views_received_30d\": 20, \"education\": [{\"institution\": \"VIT\", \"tier\": \"tier_3\", \"start_year\": 2014, \"end_year\": 2018}], \"headline\": \"Data Engineer\", \"current_title\": \"Data Engineer\", \"summary\": \"Data pipelines and infrastructure; some ML adjacency.\", \"years_of_experience\": 6, \"career_history\": [{\"title\": \"Data Engineer\", \"company\": \"Cloudera\", \"description\": \"Built ETL pipelines, Spark jobs, and feature stores.\", \"duration_months\": 48, \"start_date\": \"2022-01-01\", \"is_current\": true}], \"skills\": [{\"name\": \"Python\", \"proficiency\": \"advanced\", \"endorsements\": 12, \"duration_months\": 30}, {\"name\": \"Spark\", \"proficiency\": \"advanced\", \"endorsements\": 10, \"duration_months\": 36}, {\"name\": \"Feature Engineering\", \"proficiency\": \"intermediate\", \"endorsements\": 5, \"duration_months\": 12}]}",
+  "status": "new"
+}

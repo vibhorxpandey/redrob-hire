@@ -1,0 +1,12 @@
+{
+  "name": "set_status",
+  "description": "Update a candidate's status; optionally stamp reviewer_note + decided_by/decided_at.",
+  "type": "API",
+  "code": { "$file": "code.py" },
+  "permissions": {
+    "grants": [
+      { "resource_type": "datastore_table", "resource_name": "candidates",
+        "permission_ids": ["datastore.table.read", "datastore.record.read", "datastore.record.write"] }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": "intake-to-decision",
+  "description": "Candidate intake -> deterministic scoring -> honeypot auto-reject OR human review -> recruiter approve/reject.",
+  "start": {
+    "type": "DATASTORE_EVENT",
+    "config": { "table_name": "candidates", "operations": ["INSERT"] }
+  },
+  "nodes": [
+    {
+      "id": "score",
+      "type": "AGENT",
+      "label": "Score candidate",
+      "config": {
+        "agent_name": "scorer",
+        "input_mapping": {
+          "candidate_id": { "type": "expression", "value": "start.metadata.record_id" }
+        }
+      }
+    },
+    {
+      "id": "honeypot_gate",
+      "type": "DECISION",
+      "label": "Honeypot?",
+      "config": {
+        "rules": [
+          { "condition": "score.honeypot_flag == `true`", "next_node_id": "reject_honeypot" }
+        ]
+      }
+    },
+    {
+      "id": "reject_honeypot",
+      "type": "FUNCTION",
+      "label": "Auto-reject (honeypot)",
+      "config": {
+        "function_name": "set_status",
+        "input_mapping": {
+          "candidate_id": { "type": "expression", "value": "score.candidate_id" },
+          "status": { "type": "literal", "value": "rejected" },
+          "reviewer_note": { "type": "literal", "value": "Auto-rejected: honeypot signals detected." }
+        }
+      }
+    },
+    {
+      "id": "to_review",
+      "type": "FUNCTION",
+      "label": "Send to review queue",
+      "config": {
+        "function_name": "set_status",
+        "input_mapping": {
+          "candidate_id": { "type": "expression", "value": "score.candidate_id" },
+          "status": { "type": "literal", "value": "in_review" }
+        }
+      }
+    },
+    {
+      "id": "approval",
+      "type": "FORM",
+      "label": "Recruiter approval",
+      "config": {
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "candidate_id": { "type": "string", "default": { "type": "expression", "value": "score.candidate_id" } },
+            "approved": { "type": "boolean" },
+            "reviewer_note": { "type": "string" }
+          },
+          "required": ["approved"]
+        },
+        "ui_schema": { "ui:order": ["candidate_id", "approved", "reviewer_note"] }
+      }
+    },
+    {
+      "id": "decision_gate",
+      "type": "DECISION",
+      "label": "Approved?",
+      "config": {
+        "rules": [
+          { "condition": "approval.approved == `true`", "next_node_id": "approve" }
+        ]
+      }
+    },
+    {
+      "id": "approve",
+      "type": "FUNCTION",
+      "label": "Approve",
+      "config": {
+        "function_name": "set_status",
+        "input_mapping": {
+          "candidate_id": { "type": "expression", "value": "score.candidate_id" },
+          "status": { "type": "literal", "value": "approved" },
+          "reviewer_note": { "type": "expression", "value": "approval.reviewer_note", "optional": true },
+          "stamp_decision": { "type": "literal", "value": true }
+        }
+      }
+    },
+    {
+      "id": "reject",
+      "type": "FUNCTION",
+      "label": "Reject",
+      "config": {
+        "function_name": "set_status",
+        "input_mapping": {
+          "candidate_id": { "type": "expression", "value": "score.candidate_id" },
+          "status": { "type": "literal", "value": "rejected" },
+          "reviewer_note": { "type": "expression", "value": "approval.reviewer_note", "optional": true },
+          "stamp_decision": { "type": "literal", "value": true }
+        }
+      }
+    },
+    { "id": "end", "type": "END", "label": "Done" }
+  ],
+  "edges": [
+    { "id": "e1", "source": "score", "target": "honeypot_gate" },
+    { "id": "e2", "source": "honeypot_gate", "target": "to_review", "label": "not honeypot (default / else)" },
+    { "id": "e3", "source": "honeypot_gate", "target": "reject_honeypot", "label": "honeypot flagged (rule)" },
+    { "id": "e4", "source": "reject_honeypot", "target": "end" },
+    { "id": "e5", "source": "to_review", "target": "approval" },
+    { "id": "e6", "source": "approval", "target": "decision_gate" },
+    { "id": "e7", "source": "decision_gate", "target": "reject", "label": "not approved (default / else)" },
+    { "id": "e8", "source": "decision_gate", "target": "approve", "label": "approved (rule)" },
+    { "id": "e9", "source": "approve", "target": "end" },
+    { "id": "e10", "source": "reject", "target": "end" }
+  ]
+}

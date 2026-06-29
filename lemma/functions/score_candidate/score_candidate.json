@@ -1,0 +1,9 @@
+{
+  // Pure compute — no table/file/connector access, so no permissions.grants.
+  // Exposed to the `scorer` agent as a tool (the agent holds function.read +
+  // function.execute on it); the agent does all the table writes.
+  "name": "score_candidate",
+  "description": "Deterministic JD-fit + honeypot score for one candidate. Wraps the redrob-ranker pipeline (BM25 + BGE + cross-encoder + honeypot); no LLM.",
+  "type": "API",
+  "code": { "$file": "code.py" }
+}

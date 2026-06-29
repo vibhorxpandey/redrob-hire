@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "redrob-ranker"
+version = "0.1.0"
+description = "Hybrid retrieval candidate ranker (BM25 + BGE + cross-encoder + honeypot) exposed as a single-candidate scoring function for the redrob-hire Lemma pod."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Vibhor Pandey" }]
+
+# Core, rule-based pipeline — everything the single-candidate score_candidate()
+# wrapper needs to import and run. The ML retrieval stages (torch /
+# sentence-transformers) are an OPTIONAL extra: the wrapper degrades to a
+# neutral cross-encoder factor when they are absent (see src/score.py), so the
+# honeypot + component scoring still runs in a lightweight runtime (e.g. a Lemma
+# function sandbox).
+dependencies = [
+    "numpy==2.4.3",
+    "pyyaml==6.0.3",
+    "rank-bm25==0.2.2",
+    "pydantic==2.12.5",
+    "python-dateutil==2.9.0.post0",
+]
+
+[project.optional-dependencies]
+# Stage-2 dense retrieval + Stage-3 cross-encoder rerank. CPU torch, no CUDA.
+ml = [
+    "sentence-transformers==5.6.0",
+    "torch==2.11.0",
+    "transformers==5.12.1",
+]
+test = ["pytest==9.1.0"]
+
+[tool.setuptools]
+# The historical package is `src`; `redrob_ranker` is a thin public shim that
+# re-exports the wrapper (see redrob_ranker/__init__.py) so callers — including
+# the Lemma function — can `from redrob_ranker import score_candidate`.
+packages = ["src", "redrob_ranker"]
+# data/*.yaml (skill banks, title tiers, city tiers, JD queries) are loaded at
+# runtime by src/config.py relative to the project root; ship them in the sdist.
+# An editable install (`pip install -e .`) keeps them resolvable in place.
+[tool.setuptools.data-files]
+"data" = [
+    "data/skills_bank.yaml",
+    "data/consulting_firms.yaml",
+    "data/city_tiers.yaml",
+    "data/title_classifier.yaml",
+    "data/jd_queries.yaml",
+]

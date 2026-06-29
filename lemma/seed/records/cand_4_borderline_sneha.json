@@ -1,0 +1,8 @@
+{
+  "name": "Sneha Iyer",
+  "email": "sneha.iyer@example.com",
+  "role_applied": "Senior AI Engineer",
+  "source": "LinkedIn",
+  "resume_text": "{\"location\": \"Bengaluru, India\", \"last_active_date\": \"2026-06-20\", \"recruiter_response_rate\": 0.6, \"profile_completeness_score\": 85, \"open_to_work_flag\": true, \"willing_to_relocate\": true, \"notice_period_days\": 30, \"github_activity_score\": 60, \"interview_completion_rate\": 0.7, \"applications_submitted_30d\": 5, \"profile_views_received_30d\": 20, \"education\": [{\"institution\": \"BITS Pilani\", \"tier\": \"tier_2\", \"start_year\": 2013, \"end_year\": 2017}], \"headline\": \"Senior Software Engineer\", \"current_title\": \"Software Engineer\", \"summary\": \"Backend engineer who pivoted into ML and search relevance.\", \"years_of_experience\": 6, \"career_history\": [{\"title\": \"Software Engineer\", \"company\": \"Zomato\", \"description\": \"Worked on search ranking and retrieval features; built embeddings-based recommendation and A/B tested relevance.\", \"duration_months\": 40, \"start_date\": \"2021-03-01\", \"is_current\": true}], \"skills\": [{\"name\": \"Python\", \"proficiency\": \"expert\", \"endorsements\": 30, \"duration_months\": 50}, {\"name\": \"Elasticsearch\", \"proficiency\": \"advanced\", \"endorsements\": 9, \"duration_months\": 24}, {\"name\": \"Vector Search\", \"proficiency\": \"intermediate\", \"endorsements\": 6, \"duration_months\": 14}, {\"name\": \"XGBoost\", \"proficiency\": \"advanced\", \"endorsements\": 8, \"duration_months\": 20}]}",
+  "status": "new"
+}
